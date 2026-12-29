@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Connor Wolosewicz</title>
+<script>
+  // Links to pages of the old site go to the matching part of the city.
+  const base = '/wolosewicz-portfolio/', moved = {
+    'projects.html': '#projects', 'gis.html': '#gis', 'writing.html': '#papers', 'resume.html': 'cv.html', 'blog.html': '', 'extra.html': '',
+    'WolosewiczNetworkPaper.pdf': 'papers/green-space-violence-networks-chicago.pdf',
+    'WolosewiczUW1020FinalPaper.pdf': 'papers/law-sustainable-fashion.pdf',
+    'WolosewiczAMST2440W_ SiteVisitandAnalysisPaper.pdf': 'papers/king-street-alexandria-site-visit.pdf',
+  };
+  const to = moved[decodeURIComponent(location.pathname.split('/').pop())];
+  if (to !== undefined) location.replace(base + to);
+</script>
+</head>
+<body>
+<h1>This page has moved</h1>
+<p><a href="/wolosewicz-portfolio/">Go to Connor Wolosewicz’s portfolio</a></p>
+</body>
+</html>
