@@ -33,7 +33,7 @@ const BUILDINGS = [
     entries: [
       {
         title: "Hi, I’m Connor.",
-        image: "photos/connor.jpg", portrait: true, alt: "Connor in graduation robes near the Washington Monument",
+        image: "photos/connor.jpg", portrait: true, alt: "Connor smiling in graduation robes",
         text: "I’m an aspiring urban planner in the Chicago area hoping to make cities more sustainable. I recently graduated summa cum laude from George Washington University with a BS in Environmental and Sustainability Science and a second major in Political Science with a focus in Public Policy. Starting in January 2027, I will be pursuing a Master’s in Urban Planning and Policy from the University of Illinois Chicago.",
         more: "At GW, I gained a comprehensive understanding of socio-ecological systems and the policy levers available to govern them. I’ve applied this in my research on DC’s regulations on green infrastructure, including the progressive Green Area Ratio, and the interaction between roadside stormwater gardens and rodent infestation. While studying abroad in Sydney, I used GIS and Microsoft Suite to improve the legibility of planning codes with an AI tool.\n\nUltimately, I aim to bring these skills and a cosmopolitan understanding of urban ecology to work as an environmental municipal planner or consultant. I am also keen on exploring the world of urban development and real estate.",
       },
